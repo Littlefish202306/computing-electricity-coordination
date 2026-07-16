@@ -20,8 +20,8 @@ pip install -U pip
 
 | id | 路径 | 对应论文 | 状态 |
 |---|---|---|---|
+| P007 | [`reproductions/P007-cawosched/`](reproductions/P007-cawosched/README.md) | [P007 CaWoSched](../papers/P007-2025-schweisgut-carbon-aware-workflow-scheduling2025/notes.md) | 已登记官方仓，待本地跑通 |
 | — | `experiments/` | — | 待添加 |
-| — | `reproductions/` | — | 待添加 |
 | — | `snippets/` | — | 待添加 |
 
 ## 公开范围说明

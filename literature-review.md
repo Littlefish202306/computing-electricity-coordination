@@ -15,7 +15,7 @@
 | P002 | DC energy efficiency, DR | 中小数据中心能效与需求响应综述 |
 | P004 | Carbon-aware datacenter | 24/7 可再生供能下的容量配置与调度 |
 | P006 | Carbon-aware computing | 带性能保证的负载整形与任务放置 |
-| P007 | Workflow scheduling | 固定映射与 deadline 下的碳感知工作流 |
+| P007 | Workflow scheduling · [CaWoSched](https://github.com/KIT-EAE/CaWoSched) | 固定映射与 deadline 下的碳感知工作流 |
 
 ## 3. 电力侧（Grid-side）
 
